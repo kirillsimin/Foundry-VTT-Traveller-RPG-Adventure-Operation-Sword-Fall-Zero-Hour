@@ -67,6 +67,6 @@ Each link opens the same map every time. Download the plan as a PNG, or change a
 
 ## Credits
 
-By Kirill Simin. Maps by [derelictmaps.com](https://derelictmaps.com). Made with AI help, including the guide text, the setup script and some of the images.
+By Kirill Simin. Maps by [derelictmaps.com](https://derelictmaps.com). Made with AI help: the setup script and the start and end images were generated.
 
 This is a free, unofficial fan work. The Traveller game in all forms is owned by Mongoose Publishing. Copyright 1977 - 2026 Mongoose Publishing. Traveller is a registered trademark of Mongoose Publishing.
