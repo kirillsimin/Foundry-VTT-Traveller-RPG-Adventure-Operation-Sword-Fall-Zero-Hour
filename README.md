@@ -2,7 +2,7 @@
 
 <img width="1344" height="756" alt="station-scenic" src="https://github.com/user-attachments/assets/4e91a1dd-2bf7-44fa-8920-e1c246f203ea" />
 
-A free Traveller RPG one-shot for Foundry VTT. A space station heist for 3 to 5 players, about 2 hours.
+A free Traveller RPG one-shot for Foundry VTT. A space station heist for 3 to 5 players, about 2 hours. Its maps come from [derelictmaps.com](https://derelictmaps.com), a free sci-fi map generator.
 
 **Needs:** Foundry version 13 and the [Mongoose Traveller 2e system](https://foundryvtt.com/packages/mgt2e).
 
@@ -55,6 +55,15 @@ Open the **Macros** tab, run **Sword-Fall Adventure Setup** and click **New game
 - **The setup window didn't open:** open the **Macros** tab, click **Sword-Fall Adventure Setup** and press **Execute**.
 - **The list has an orange LOOK line:** it tells you what needs attention.
 - **Something disappeared during play:** run the same macro and choose **Just check**. It puts back what's missing without resetting your game.
+
+## The maps
+
+The module already has both maps, with walls, doors and lights. To print them, or to see them in the free map generator:
+
+- **The station (Acts I to III):** [bgj37z-SXLA2A61](https://derelictmaps.com/#bgj37z-SXLA2A61/planet), 36×48 squares
+- **Hangar Bay 1 (Act IV):** [zwsfc5-PLLD2A31](https://derelictmaps.com/#zwsfc5-PLLD2A31), 24×36 squares
+
+Each link opens the same map every time. Download the plan as a PNG, or change any setting to make a map of your own.
 
 ## Credits
 
